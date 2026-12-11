@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Web demos — five industries, five sites</title>
+<meta name="description" content="Five landing-page concepts for small businesses: roadside assistance, AI ad drafting, garden design, a diner and a streetwear label.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300&family=Inter:wght@400;500;600&family=Space+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+  :root{--cream:#f1ecdf;--ink:#151512;--muted:#726d60;--line:#cfc7b4;--red:#c8452e}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  .wrap{width:min(1200px,92vw);margin:0 auto}
+  header{padding:34px 0 26px;border-bottom:1px solid var(--line)}
+  .top{display:flex;justify-content:space-between;gap:20px;font:400 10px/1 "Space Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .hero{padding:64px 0 52px}
+  h1{font-family:Fraunces,serif;font-weight:300;font-size:clamp(48px,7.4vw,104px);line-height:.94;letter-spacing:-.04em;margin:0;max-width:14ch}
+  h1 em{font-style:italic;color:var(--red)}
+  .intro{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:end;margin-top:28px}
+  .intro p{max-width:46ch;color:#5b574b;margin:0;font-size:15px}
+  .intro .stamp{font:400 10px/1.7 "Space Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-align:right;white-space:nowrap}
+  .list{border-top:1px solid var(--ink)}
+  .row{display:grid;grid-template-columns:54px 1.05fr 1.6fr auto;gap:26px;align-items:center;padding:26px 8px;border-bottom:1px solid var(--line);text-decoration:none;position:relative;transition:background .18s ease,padding .18s ease}
+  .row:hover{background:#e9e2d2;padding-left:18px}
+  .row .n{font:400 11px/1 "Space Mono",monospace;color:var(--red)}
+  .row .name{font-family:Fraunces,serif;font-weight:400;font-size:clamp(26px,3vw,38px);line-height:1;letter-spacing:-.02em}
+  .row .name small{display:block;font:400 10px/1 "Space Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:7px;font-family:"Space Mono",monospace}
+  .row .desc{font-size:14px;color:#5b574b;max-width:52ch}
+  .row .go{font:400 10px/1 "Space Mono",monospace;letter-spacing:.1em;text-transform:uppercase;display:flex;align-items:center;gap:9px;white-space:nowrap}
+  .row .go svg{width:17px;height:17px;transition:transform .18s ease}
+  .row:hover .go svg{transform:translateX(5px)}
+  .row .go::before{content:"";width:6px;height:6px;background:var(--red);border-radius:50%}
+  .foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;padding:34px 0 44px;font:400 10px/1.7 "Space Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+  .foot a{text-decoration:none;border-bottom:1px solid var(--line)}
+  .foot a:hover{border-color:var(--ink);color:var(--ink)}
+  @media(max-width:860px){
+    .intro{grid-template-columns:1fr}
+    .intro .stamp{text-align:left}
+    .row{grid-template-columns:36px 1fr auto;gap:14px}
+    .row .desc{grid-column:2 / -1;grid-row:2;margin-top:-8px}
+    .row .go{grid-column:3;grid-row:1}
+    .hero{padding:44px 0 36px}
+  }
+  @media(max-width:520px){
+    .row .go{font-size:0}
+    .row .go svg{width:20px;height:20px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><div class="top"><span>Work samples / 2026</span><span>Five industries</span></div></header>
+
+  <section class="hero">
+    <h1>Five ways to show, not <em>tell.</em></h1>
+    <div class="intro">
+      <p>Each of these is a complete one-page site built for a specific kind of small business. Real layouts, real copy, no placeholder lorem. Open one and imagine it with your own name on it.</p>
+      <div class="stamp">Built with plain HTML &amp; CSS<br>Fast · responsive · no builder</div>
+    </div>
+  </section>
+
+  <div class="list">
+    <a class="row" href="https://demo-roadside.pages.dev/">
+      <span class="n">01</span>
+      <span class="name">Piney Roadside<small>Commercial roadside · East Texas</small></span>
+      <span class="desc">A phone-first site for a 24/7 recovery business. Flat-rate services, coverage list and a dispatcher CTA that works on a cracked screen at the side of the road.</span>
+      <span class="go">View demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+    </a>
+    <a class="row" href="https://demo-adpilot.pages.dev/">
+      <span class="n">02</span>
+      <span class="name">AdPilot<small>AI ad drafting · product concept</small></span>
+      <span class="desc">An intake form that turns into review-ready ad copy for Meta, Google and email. Includes a working in-browser demo — type a business, get three drafts.</span>
+      <span class="go">View demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+    </a>
+    <a class="row" href="https://demo-landscaping.pages.dev/">
+      <span class="n">03</span>
+      <span class="name">Hedgerow &amp; Stone<small>Garden design · Hudson Valley</small></span>
+      <span class="desc">An editorial studio site with a vintage garden photograph, a services list and a process that sells the long view instead of the cheapest quote.</span>
+      <span class="go">View demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+    </a>
+    <a class="row" href="https://demo-cafe.pages.dev/">
+      <span class="n">04</span>
+      <span class="name">Marigold Diner<small>All-day café · Austin</small></span>
+      <span class="desc">A retro diner site built around one great interior photo: menu with prices, today's plate, hours and directions. Warm without being twee.</span>
+      <span class="go">View demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+    </a>
+    <a class="row" href="https://demo-streetwear.pages.dev/">
+      <span class="n">05</span>
+      <span class="name">AFTERHOURS<small>Streetwear · Kolkata</small></span>
+      <span class="desc">A small-drop storefront with a lookbook hero, product grid, drop details and a single email capture. Built to sell out 120 pieces, not to look like everyone else.</span>
+      <span class="go">View demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+    </a>
+  </div>
+
+  <div class="foot">
+    <span>Demo concepts · not affiliated with any real business</span>
+    <span>Static sites · deploy on Cloudflare Pages</span>
+    <a href="https://github.com/andywijaya15/web-demos">Source on GitHub</a>
+  </div>
+</div>
+</body>
+</html>
